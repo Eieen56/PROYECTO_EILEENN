@@ -1,1 +1,1 @@
-# Código del frontend
+# Comentario de prueba para evidencia
